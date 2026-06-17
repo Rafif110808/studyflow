@@ -28,7 +28,7 @@
                         @empty
 
                         <div>
-                            Belum ada tugas.
+                            Belum ada tugas...
                         </div>
 
                         @endforelse
