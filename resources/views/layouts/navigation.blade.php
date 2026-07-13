@@ -15,6 +15,21 @@
                     <x-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                         {{ __('Dashboard') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('tasks.index')" :active="request()->routeIs('tasks.*')">
+                        {{ __('Tugas') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('timer.index')" :active="request()->routeIs('timer.*')">
+                        {{ __('Timer') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('calendar.index')" :active="request()->routeIs('calendar.*')">
+                        {{ __('Kalender') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('habits.index')" :active="request()->routeIs('habits.*')">
+                        {{ __('Kebiasaan') }}
+                    </x-nav-link>
+                    <x-nav-link :href="route('reminders.index')" :active="request()->routeIs('reminders.*')">
+                        {{ __('Jadwal Belajar') }}
+                    </x-nav-link>
                 </div>
             </div>
 
@@ -43,7 +58,7 @@
                             @csrf
 
                             <x-dropdown-link :href="route('logout')"
-                                    onclick="event.preventDefault();
+                                onclick="event.preventDefault();
                                                 this.closest('form').submit();">
                                 {{ __('Log Out') }}
                             </x-dropdown-link>
@@ -70,6 +85,21 @@
             <x-responsive-nav-link :href="route('dashboard')" :active="request()->routeIs('dashboard')">
                 {{ __('Dashboard') }}
             </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('tasks.index')" :active="request()->routeIs('tasks.*')">
+                {{ __('Tugas') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('timer.index')" :active="request()->routeIs('timer.*')">
+                {{ __('Timer') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('calendar.index')" :active="request()->routeIs('calendar.*')">
+                {{ __('Kalender') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('habits.index')" :active="request()->routeIs('habits.*')">
+                {{ __('Kebiasaan') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('reminders.index')" :active="request()->routeIs('reminders.*')">
+                {{ __('Jadwal Belajar') }}
+            </x-responsive-nav-link>
         </div>
 
         <!-- Responsive Settings Options -->
@@ -89,7 +119,7 @@
                     @csrf
 
                     <x-responsive-nav-link :href="route('logout')"
-                            onclick="event.preventDefault();
+                        onclick="event.preventDefault();
                                         this.closest('form').submit();">
                         {{ __('Log Out') }}
                     </x-responsive-nav-link>
